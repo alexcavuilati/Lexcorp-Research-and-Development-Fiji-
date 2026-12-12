@@ -8,7 +8,8 @@ A lightweight static site introducing Project Pacific Edge, Lexcorp Research and
 .
 ├── assets/
 │   ├── css/style.css
-│   └── js/main.js
+│   ├── js/main.js
+│   └── images/lexcorp-logo.svg
 ├── .github/workflows/deploy.yml
 ├── .nojekyll
 └── index.html

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1080" viewBox="0 0 1080 1080" role="img" aria-labelledby="title description">
+  <title id="title">Lexcorp Research and Development</title>
+  <desc id="description">Lexcorp compass and geometric emblem with the Lexcorp Research and Development wordmark.</desc>
+  <rect width="1080" height="1080" fill="#05070a"/>
+  <g fill="none" stroke-linejoin="round" stroke-linecap="square">
+    <circle cx="540" cy="300" r="54" stroke="#f5f7fa" stroke-width="18"/>
+    <circle cx="540" cy="300" r="29" stroke="#f5f7fa" stroke-width="12"/>
+    <path d="M540 165 L540 246 M540 360 L540 454" stroke="#f5f7fa" stroke-width="18"/>
+    <path d="M258 646 L348 646 L410 720" stroke="#77818f" stroke-width="18"/>
+    <path d="M822 646 L732 646 L670 720" stroke="#77818f" stroke-width="18"/>
+    <path d="M258 646 L410 646 L540 792 L670 646 L822 646 L540 646 Z" stroke="#77818f" stroke-width="18"/>
+    <path d="M540 354 L300 654 L540 846 L780 654 Z" stroke="#f5f7fa" stroke-width="18"/>
+    <path d="M540 354 L408 654 L540 810" stroke="#dc2626" stroke-width="16"/>
+    <path d="M540 354 L672 654 L540 810" stroke="#dc2626" stroke-width="16"/>
+    <path d="M338 686 L540 916 L742 686" stroke="#77818f" stroke-width="16"/>
+  </g>
+  <g fill="#ffffff" font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+    <text x="540" y="1010" font-size="128" font-weight="700" letter-spacing="10">LEXCORP</text>
+  </g>
+  <g fill="#a1a1aa" font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+    <text x="540" y="1048" font-size="38" letter-spacing="7">RESEARCH &amp; DEVELOPMENT</text>
+  </g>
+</svg>
