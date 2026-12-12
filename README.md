@@ -26,14 +26,11 @@ Then open http://localhost:8000.
 
 ## Deploy
 
-Push to `main` to trigger the GitHub Pages workflow, or select **Settings → Pages → Source: GitHub Actions** and run the workflow manually.
+First select **Settings → Pages → Source: GitHub Actions** to enable Pages for the repository. Then push to `main` to trigger deployment, or run the workflow manually.
 
-## Before going live
+## Remaining project details
 
-Replace each placeholder in `index.html`:
+Fill these project details in `index.html` when confirmed:
 
 - `[REPLACE: timeline]` (three project phase timelines)
 - `[REPLACE]` for initial capacity, target go-live, and modules planned
-- `REPLACE@example.com [REPLACE]` with the contact email
-- `+679 000 0000 [REPLACE]` with the contact phone number
-- `[REPLACE: street address]` with the Suva office street address
