@@ -9,9 +9,13 @@ A lightweight static site introducing Project Pacific Edge, Lexcorp Research and
 ├── assets/
 │   ├── css/style.css
 │   ├── js/main.js
-│   └── images/lexcorp-logo.svg
+│   ├── images/lexcorp-logo.svg
+│   └── img/
+│       └── favicon.svg
 ├── .github/workflows/deploy.yml
 ├── .nojekyll
+├── .gitignore
+├── README.md
 └── index.html
 ```
 
@@ -29,9 +33,13 @@ Then open http://localhost:8000.
 
 First select **Settings → Pages → Source: GitHub Actions** to enable Pages for the repository. Then push to `main` to trigger deployment, or run the workflow manually.
 
-## Remaining project details
+## Pre-launch placeholders
 
-Fill these project details in `index.html` when confirmed:
+Replace these `[REPLACE]` markers in `index.html` before public distribution:
 
-- `[REPLACE: timeline]` (three project phase timelines)
-- `[REPLACE]` for initial capacity, target go-live, and modules planned
+- `[REPLACE: company email]` (contact details and inquiry links)
+- `[REPLACE: business phone]`
+- `[REPLACE: registered legal entity name and registration number]`
+- `[REPLACE: live site URL]` (Open Graph and canonical URLs)
+
+Create `assets/img/og-image.png` as a 1200 x 630 px social preview image before publishing. No placeholder image is included.
