@@ -383,7 +383,7 @@ h2 {
 }
 
 .phase-number {
-  color: var(--accent);
+  color: var(--accent-text);
 }
 
 .phase-timeline {
