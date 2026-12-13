@@ -35,10 +35,8 @@ First select **Settings → Pages → Source: GitHub Actions** to enable Pages f
 
 ## Pre-launch placeholders
 
-Replace these `[REPLACE]` markers in `index.html` before public distribution:
+Replace the remaining `[REPLACE]` markers in `index.html` before public distribution:
 
-- `[REPLACE: company email]` (contact details and inquiry links)
-- `[REPLACE: business phone]`
 - `[REPLACE: registered legal entity name and registration number]`
 - `[REPLACE: live site URL]` (Open Graph and canonical URLs)
 
